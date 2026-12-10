@@ -10,6 +10,9 @@ Hecha con React, TypeScript, Tailwind CSS y Vite. La base de datos estará en Su
 - 3 KPIs calculados al momento: ingresos facturados, citas próximas y tareas pendientes.
 - Tabla de citas con buscador y filtro por estado.
 - Ficha lateral de cada cita con sus datos y una lista de tareas que se pueden marcar como hechas.
+- Menú lateral con cuatro secciones: Panel, Contactos, Pipeline y Citas y Tareas.
+- **Pipeline**: 4 tarjetas de resumen (Leads nuevos, Cita agendada, Propuesta enviada, Cerrados) con la evolución de la semana, y un tablero con una columna por etapa. Cada cliente se puede mover a la siguiente etapa o abrir su chat de WhatsApp.
+- **Citas y Tareas**: a la izquierda las citas de hoy con Confirmar o Reprogramar; a la derecha las tareas pendientes, que se tachan al marcarlas.
 
 ## Estado actual
 
@@ -20,7 +23,7 @@ La app funciona con **datos de ejemplo en memoria** (en `src/App.tsx`). Las tabl
 ```
 src/App.tsx           La aplicación completa
 src/main.tsx          Punto de entrada
-supabase/schema.sql   Tablas pacientes, citas y tareas
+supabase/schema.sql   Tablas de la base de datos (las del pipeline aún sin aplicar)
 .env.example          Plantilla para la URL y la clave de Supabase
 ```
 
